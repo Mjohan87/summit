@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summit506</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <header id="inicio">
+        <!-- nav agrupa los enlaces principales de navegacion p-->
+        <nav>
+            <!-- el div agrupa el logo y los enlances para poder alinearlos -->
+            <div class="nav-content">
+                <a href="#inicio" class="logo">
+                    <img src="img/logo.png" alt="logosummi506">
+                </a>
+
+                <div class="nav-links" id="nav-links">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#inicio">Nosotros</a>
+                    <a href="#inicio">Rutas</a>
+                    <a href="#inicio">Uniformes</a>
+                    <a href="#inicio">Experiencias</a>
+                    <a href="#inicio">Fanzone</a>
+                    <a href="#inicio">Paquetes</a>
+                </div>
+                <!-- para el boton del menu solo se vera en movil -->
+                <button class="menu-btn" id=menu-btn aria-label="Abrir-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+        <!--seccion para la portada del carrucel  -->
+        <div class="hero">
+            <div class="imgContainer">
+                <div class="carrucel">
+                    <img src="img/carrucel1.jpg" alt="muchachos en bicicleta">
+                    <div class="content">
+                        <h1>Descubre caminos, conquista nuevas alturas </h1>
+                        <P>Recorre los impresionantes paisajes de la Zona de Los Santos a través de rutas llenas de
+                            desafíos, ascensos exigentes y descensos emocionantes. Conoce cada etapa, explora sus
+                            recorridos
+                            y prepárate para vivir una aventura sobre ruedas.</P>
+                        <a href="#rutas" class="btn-primero">Explorar rutas</a>
+                    </div>
+                </div>
+                <div class="carrucel">
+                    <img src="img/carrucel2.jpg" alt="muchachos en bicicleta">
+                    <div class="content">
+                        <h1>Vive la emoción, disfruta SUMMIT 506 </h1>
+                        <P>Descubre todo lo que te espera fuera de los senderos: conciertos en vivo, música, actividades
+                            para niños y experiencias para compartir en familia. Tres días de entretenimiento, aventura
+                            y diversión donde cada momento se convierte en un recuerdo inolvidable.</P>
+                        <a href="#rutas" class="btn-primero">Explorar rutas</a>
+                    </div>
+                </div>
+                <div class="carrucel">
+                    <img src="img/carrucel3.jpg" alt="muchachos en bicicleta">
+                    <div class="content">
+                        <h1>Descubre caminos, conquista nuevas alturas </h1>
+                        <P>Recorre los impresionantes paisajes de la Zona de Los Santos a través de rutas llenas de
+                            desafíos, ascensos exigentes y descensos emocionantes. Conoce cada etapa, explora sus
+                            recorridos
+                            y prepárate para vivir una aventura sobre ruedas.</P>
+                        <a href="#rutas" class="btn-primero">Explorar rutas</a>
+                    </div>
+                </div>
+
+            </div>
+            <button class="anterior" id="anterior">
+                < </button>
+                    <button class="siguiente" id="siguiente"> > </button>
+        </div>
+    </header>
+    <!-- todo el contenido principal -->
+    <main>
+        <!-- recordar  id nosostros conecta con el menu-->
+        <section class="historia-section" id="nosotros">
+            <article class="container">
+                <div class="historia-grid">
+                    <div class="historia-text">
+                        <h2>Historia de SUMMIT 506</h2>
+                        <!-- span resalta el subtitulo sin romper el orden que lleva -->
+                        <span class="subtitulo-orange">Nacida entre montañas, creada para desafiar límites</span>
+                        <p>SUMMIT 506 surge en el corazón de la Zona de Los Santos, como una iniciativa para reunir a
+                            los amantes del ciclismo de montaña en un escenario lleno de naturaleza, aventura y
+                            desafíos. Inspirada en los paisajes, montañas y senderos de la región, esta competencia
+                            busca destacar el potencial de la zona como destino para el turismo deportivo y las
+                            experiencias al aire libre.</p>
+
+                        <p>A través de recorridos que combinan resistencia, técnica y adrenalina, SUMMIT 506 invita a
+                            ciclistas nacionales e internacionales a poner a prueba sus habilidades, superar sus propios
+                            límites y disfrutar de la riqueza natural que caracteriza a esta región de Costa Rica. Más
+                            que una competencia, representa un espacio de encuentro, convivencia y pasión por el MTB,
+                            donde cada participante tiene la oportunidad de vivir nuevos desafíos y conquistar su propia
+                            cima.</p>
+                    </div>
+                    <div class="historiaImagen">
+                        <img src="img/historias summit.png" alt="ciclistas">
+                    </div>
+                </div>
+                <!-- tarjetas -->
+
+
+                <div class="wrapper">
+                    <h3>NUESTRA IDENTIDAD</h3>
+                    <div class="tarejtGrid">
+                        <article class="identCard">
+                            <div>
+                                <h4>Misión</h4>
+                                <P>Promover el ciclismo de montaña mediante competencias que desafíen las
+                                    habilidades de los participantes, impulsen el deporte y permitan descubrir la
+                                    belleza natural de la Zona de Los Santos.</P>
+                            </div>
+                            <div>
+                                <h4>Compromiso</h4>
+                                <P>Ofrecer una experiencia segura, emocionante y de calidad, fomentando el respeto
+                                    por el entorno natural, el compañerismo y el desarrollo del ciclismo de montaña
+                                    en Costa Rica.</P>
+                            </div>
+                            <div>
+                                <h4>VISIÓN</h4>
+                                <P>Convertirnos en una competencia de MTB reconocida a nivel nacional e
+                                    internacional, destacando por su organización, sus recorridos </P>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                </div>
+            </article>
+        </section>
+        <section class="rurassummit">
+            <article class="container">
+                <div class="rutasummit">
+                    <h2>RUTAS SUMMIT 506</h2>
+                    <span class="frase">Tres recorridos, infinitos desafíos y una misma pasión.</span>
+                    <p class="rutasp">Las rutas de SUMMIT 506 están diseñadas para llevar a cada participante a vivir
+                        una experiencia única por
+                        los paisajes de la Zona de Los Santos. Cada recorrido combina senderos naturales, caminos
+                        rurales,
+                        ascensos exigentes y descensos llenos de adrenalina, poniendo a prueba la resistencia, técnica y
+                        determinación de los ciclistas.</p>
+                </div>
+                <div class="tarjetasruta">
+                    <div class="tarjetaruta">
+                        <h3 class="nombreruta">CERRO LA PLACA</h3>
+                        <img src="img/ruta1.png" alt="mapas">
+                        <h4 class="distancia">DISTANCIA:42KM</h4>
+                        <p class="claserutas">"Senderos técnicos y concentración absoluta."</p>
+                    </div>
+                    <div class="tarjetaruta">
+                        <h3 class="nombreruta">CERRO LA CRUZ</h3>
+                        <img src="img/ruta2.png" alt="mapas">
+                        <h4 class="distancia">DISTANCIA:28KM</h4>
+                        <p class="claserutas"> "La cumbre compartida y hermandad."</p>
+                    </div>
+                    <div class="tarjetaruta">
+                        <h3 class="nombreruta">CERRO LA ROCA</h3>
+                        <img src="img/ruta3.png" alt="mapas">
+                        <h4 class="distancia">DISTANCIA:20KM</h4>
+                        <p class="claserutas">"Sendero desafiantes y adrenalina en cada descenso."</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <section class="uniformes">
+            <article class="container">
+                <div class="unisumm">
+                    <h2>UNIFORMES Summit 506</h2>
+                    <span class="frase">Viste la pasión, representa el desafío.</span>
+                    <p class="parrau">Cada uniforme representa el espíritu de SUMMIT 506: esfuerzo, identidad y pasión
+                        por el ciclismo de montaña. Descubre los diseños exclusivos que acompañan a nuestros ciclistas
+                        en cada recorrido, inspirados en la naturaleza, los paisajes de la Zona de Los Santos y la
+                        emoción de conquistar nuevas cumbres. Más que una prenda, es parte de una experiencia que se
+                        lleva con orgullo dentro y fuera de la montaña.</P>
+                </div>
+                <div class="fotouni">
+                    <img src="img/uniforme1.png" alt="">
+                    <img src="img/uniforme2.png" alt="">
+                </div>
+            </article>
+        </section>
+        <section class="paquetes">
+            <article class="container">
+                <div class="psummit">
+                    <h2 class="titulo">Paquetes SUMMIT 506</h2>
+                    <span class="frase">Una experiencia a tu medida, una aventura que recordarás.</span>
+                    <P class="tparra">Vive SUMMIT 506 a tu manera con paquetes diseñados para disfrutar cada momento de
+                        la competencia. Elige la experiencia que mejor se adapte a ti y descubre todo lo que tenemos
+                        preparado. Cada paquete incluye opciones de alojamiento en cabañas y alimentación asignada, con
+                        beneficios y servicios exclusivos según la experiencia que elijas. ¡Disfruta de la aventura,
+                        descansa y recarga energías para conquistar la montaña!</P>
+                    <div class="botones">
+                        <button class="btn" id="btnpaquete1">Paquete 1</button>
+                        <button class="btn" id="btnpaquete2">Paquete 2</button>
+                    </div>
+                </div>
+                <article class="contenidotabs">
+                    <div class="tab visible" id="tab1">
+                        <div class="contenedorpaquetes">
+                            <div class="cardspaquete">
+                                <div class="cardpaquete">
+                                    <img src="img/cabaña.jpg" alt="">
+                                    <div class="footercard">
+                                        <h3 class="nombrelocal">Cabaña El Coyote</h3>
+                                        <p class="phone">+50670896541</p>
+                                    </div>
+
+                                </div>
+                                <div class="cardpaquete">
+                                    <img src="img/bongos.jpg" alt="">
+                                    <div class="footercard">
+                                        <h3 class="nombrelocal">Bongos</h3>
+                                        <p class="phone">+50670896541</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card3">
+                                <div>
+                                    <h3 class="paquettitu">PAQUETE SENDERO</h3>
+                                    <p class="precio">₡85.000</p>
+                                </div>
+                                <div class="alojamiento">
+                                    <p>Alojamiento en cabaña compartida.</p>
+                                    <p>Desayuno y cena.</p>
+                                    <p>Kit de bienvenida.</p>
+                                    <p>Acceso a la Fan Zone.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </article>
+        </section>
+        <section class="experienciasummit" id="experiencia">
+            <article class="container">
+                <h2 class="text">Experiencias SUMMIT 506</h2>
+                <span class="frase">Revive cada momento, siente la emoción de cada recorrido.</span>
+            </div>
+            <p class="textaventura">La aventura de SUMMIT 506 va más allá de la competencia. Descubre los paisajes, la
+                adrenalina de los recorridos y los momentos que hacen única esta experiencia. Explora nuestras galerías
+                y conoce de cerca todo lo que se vive dentro y fuera de los senderos.</p>
+            <div class="cardsexper">
+                <div>
+
+                </div>
+                <div class="experienciascard">
+                    <div class="experiencia">
+                        <h3>CERRO LA PLACA </h3>
+                        <p class="verdadero">El verdadero poder nace cuando decides no rendirte.</p>
+                        <button class="btn">Inscribirse</button>
+                    </div>
+                </div>
+
+            </div>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>
